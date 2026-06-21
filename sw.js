@@ -1,9 +1,12 @@
-const CACHE_NAME = "artemiah-gunce-v1";
+const CACHE_NAME = "artemiah-gunceleri-v2";
 const urlsToCache = [
   "./index.html",
   "./manifest.json",
   "./icon-192.png",
-  "./icon-512.png"
+  "./icon-512.png",
+  "./bg/1.jpg", "./bg/2.jpg", "./bg/3.jpg", "./bg/4.jpg", "./bg/5.jpg",
+  "./bg/6.jpg", "./bg/7.jpg", "./bg/8.jpg", "./bg/9.jpg", "./bg/10.jpg",
+  "./bg/11.jpg", "./bg/12.jpg", "./bg/13.jpg", "./bg/14.jpg"
 ];
 
 self.addEventListener("install", (event) => {
